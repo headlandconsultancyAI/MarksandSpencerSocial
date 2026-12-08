@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-07T20:56:11Z",
- "window_start": "2025-12-07",
- "window_end": "2026-12-07",
+ "built_at": "2026-12-08T19:40:45Z",
+ "window_start": "2025-12-08",
+ "window_end": "2026-12-08",
  "sources": {
   "linkedin": {
    "fetched": false,
@@ -11,7 +11,7 @@
   "instagram": {
    "fetched": true,
    "scraped_posts": 11,
-   "posts_in_window": 2807
+   "posts_in_window": 2810
   },
   "x": {
    "fetched": true,
