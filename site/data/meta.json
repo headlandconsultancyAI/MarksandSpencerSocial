@@ -1,22 +1,22 @@
 {
- "built_at": "2026-12-08T19:40:45Z",
- "window_start": "2025-12-08",
- "window_end": "2026-12-08",
+ "built_at": "2026-12-09T22:40:28Z",
+ "window_start": "2025-12-09",
+ "window_end": "2026-12-09",
  "sources": {
   "linkedin": {
-   "fetched": false,
-   "scraped_posts": 0,
+   "fetched": true,
+   "scraped_posts": 1,
    "posts_in_window": 387
   },
   "instagram": {
    "fetched": true,
    "scraped_posts": 11,
-   "posts_in_window": 2810
+   "posts_in_window": 2813
   },
   "x": {
    "fetched": true,
    "scraped_posts": 81,
-   "posts_in_window": 37
+   "posts_in_window": 36
   },
   "tiktok": {
    "fetched": true,
